@@ -1,0 +1,168 @@
+fileFormatVersion: 2
+guid: 4bb4aa12ecef54e44bff6a0648ef93cd
+labels:
+- hockey
+- hockeyarena
+- icehockeyarena
+- hockeyrink
+- hockeystick
+- hockeypuck
+- puck
+- hockeystadium
+- arena
+- stadium
+- goalie
+- crowd
+- rink
+- sport
+- sports
+- hockeygame
+- game
+ModelImporter:
+  serializedVersion: 18
+  fileIDToRecycleName:
+    100000: arena
+    100002: boards
+    100004: crowd_back
+    100006: crowd_bottom
+    100008: crowd_front
+    100010: glass
+    100012: goal1
+    100014: goal2
+    100016: //RootNode
+    100018: jumbotron
+    100020: jumbotron_screen
+    100022: rails
+    100024: rink
+    400000: arena
+    400002: boards
+    400004: crowd_back
+    400006: crowd_bottom
+    400008: crowd_front
+    400010: glass
+    400012: goal1
+    400014: goal2
+    400016: //RootNode
+    400018: jumbotron
+    400020: jumbotron_screen
+    400022: rails
+    400024: rink
+    2300000: arena
+    2300002: boards
+    2300004: crowd_back
+    2300006: crowd_bottom
+    2300008: crowd_front
+    2300010: glass
+    2300012: goal1
+    2300014: goal2
+    2300016: jumbotron
+    2300018: jumbotron_screen
+    2300020: rails
+    2300022: rink
+    3300000: arena
+    3300002: boards
+    3300004: crowd_back
+    3300006: crowd_bottom
+    3300008: crowd_front
+    3300010: glass
+    3300012: goal1
+    3300014: goal2
+    3300016: jumbotron
+    3300018: jumbotron_screen
+    3300020: rails
+    3300022: rink
+    4300000: arena
+    4300002: boards
+    4300004: glass
+    4300006: crowd_front
+    4300008: crowd_bottom
+    4300010: crowd_back
+    4300012: rails
+    4300014: hockey_rink
+    4300016: goal1
+    4300018: goal2
+    4300020: advertisements
+    4300022: scoreboard
+    4300024: scoreboard_jumbotron
+    4300026: scoreboard_home_score_digit1
+    4300028: scoreboard_home_score_digit2
+    4300030: scoreboard_home_score_digit3
+    4300032: scoreboard_visitors_score_digit1
+    4300034: scoreboard_visitors_score_digit2
+    4300036: scoreboard_visitors_score_digit3
+    4300038: scoreboard_game_clock_digit1
+    4300040: scoreboard_game_clock_digit2
+    4300042: scoreboard_game_clock_digit3
+    4300044: scoreboard_game_clock_digit4
+    4300046: rink
+    4300048: jumbotron
+    4300050: home_score_digit1
+    4300052: home_score_digit2
+    4300054: home_score_digit3
+    4300056: visitors_score_digit1
+    4300058: visitors_score_digit2
+    4300060: visitors_score_digit3
+    4300062: game_clock_digit1
+    4300064: game_clock_digit2
+    4300066: game_clock_digit3
+    4300068: game_clock_digit4
+    4300070: jumbotron_screen
+    11100000: //RootNode
+  materials:
+    importMaterials: 1
+    materialName: 1
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    optimizeGameObjects: 0
+    motionNodeName: 
+    animationCompression: 1
+    animationRotationError: .5
+    animationPositionError: .5
+    animationScaleError: .5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    human: []
+    skeleton: []
+    armTwist: .5
+    foreArmTwist: .5
+    upperLegTwist: .5
+    legTwist: .5
+    armStretch: .0500000007
+    legStretch: .0500000007
+    feetSpacing: 0
+    rootMotionBoneName: 
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
